@@ -53,6 +53,11 @@ To generate the required JSON files for your travel data, you can use the provid
    ```
    - Replace `scripts/process-all-travel-data.js` with the script you want to run.
    - Adjust the volume path if your data is in a different location.
+3. Rebuild the road-following routes after adding photos (needs network; answers are cached):
+   ```sh
+   docker run --rm -v $(pwd)/data:/app/data ghcr.io/estran-studio/travel-site-builder:latest node scripts/build-routes.js ./data
+   ```
+   Routes come from photo positions in time order, joined by real road/ferry routes (Valhalla, OSRM); stale GPS outliers are ignored and each chapter starts where the previous one ended.
 
 ## Purpose
 
