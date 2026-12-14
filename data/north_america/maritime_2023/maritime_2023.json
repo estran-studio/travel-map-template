@@ -1,0 +1,866 @@
+{
+  "id": "maritime_2023",
+  "name": "Maritimes 2023",
+  "route": {
+    "start": {
+      "latitude": 47.992075,
+      "longitude": -66.73956666666666
+    },
+    "end": {
+      "latitude": 44.71812777777778,
+      "longitude": -62.87878055555556
+    },
+    "path": [
+      {
+        "latitude": 47.992075,
+        "longitude": -66.73956666666666,
+        "date": "2023-12-04T10:50:01Z"
+      },
+      {
+        "latitude": 47.97789166666667,
+        "longitude": -66.68699722222223,
+        "date": "2023-12-04T12:50:09Z"
+      },
+      {
+        "latitude": 47.50899722222222,
+        "longitude": -65.67689444444444,
+        "date": "2023-12-05T09:36:10Z"
+      },
+      {
+        "latitude": 47.78818888888889,
+        "longitude": -65.25495,
+        "date": "2023-12-05T12:51:09Z"
+      },
+      {
+        "latitude": 46.541402777777776,
+        "longitude": -64.69972222222222,
+        "date": "2023-12-06T09:47:53Z"
+      },
+      {
+        "latitude": 46.21866111111111,
+        "longitude": -64.55611944444445,
+        "date": "2023-12-06T13:01:13Z"
+      },
+      {
+        "latitude": 46.39516111111111,
+        "longitude": -63.81175833333333,
+        "date": "2023-12-06T16:24:22Z"
+      },
+      {
+        "latitude": 46.199236111111105,
+        "longitude": -63.13831666666667,
+        "date": "2023-12-07T12:06:07Z"
+      },
+      {
+        "latitude": 45.92711944444444,
+        "longitude": -63.84283611111111,
+        "date": "2023-12-09T14:06:27Z"
+      },
+      {
+        "latitude": 45.75445833333333,
+        "longitude": -62.17489166666667,
+        "date": "2023-12-10T13:34:35Z"
+      },
+      {
+        "latitude": 45.75109444444445,
+        "longitude": -62.18242222222222,
+        "date": "2023-12-10T13:46:46Z"
+      },
+      {
+        "latitude": 45.64548055555556,
+        "longitude": -61.65747777777778,
+        "date": "2023-12-12T14:36:09Z"
+      },
+      {
+        "latitude": 46.01372222222222,
+        "longitude": -60.39848888888889,
+        "date": "2023-12-15T10:50:39Z"
+      },
+      {
+        "latitude": 46.662102777777775,
+        "longitude": -60.43883333333333,
+        "date": "2023-12-17T11:31:18Z"
+      },
+      {
+        "latitude": 46.66405555555556,
+        "longitude": -60.4532,
+        "date": "2023-12-17T12:04:59Z"
+      },
+      {
+        "latitude": 46.77741388888889,
+        "longitude": -60.332033333333335,
+        "date": "2023-12-17T14:22:54Z"
+      },
+      {
+        "latitude": 44.97096944444445,
+        "longitude": -62.08123055555556,
+        "date": "2023-12-18T11:11:51Z"
+      },
+      {
+        "latitude": 44.71812777777778,
+        "longitude": -62.87878055555556,
+        "date": "2023-12-18T14:09:53Z"
+      }
+    ]
+  },
+  "startDate": "2023-12-04T10:50:01Z",
+  "endDate": "2023-12-18T14:09:53Z",
+  "photoClusters": [
+    {
+      "id": "cluster-1",
+      "photos": [
+        {
+          "id": "PXL_20231204_145001675.jpg",
+          "url": "north_america/maritime_2023/PXL_20231204_145001675",
+          "position": {
+            "latitude": 47.992075,
+            "longitude": -66.73956666666666
+          },
+          "date": "2023-12-04T10:50:01Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282258/north_america/maritime_2023/PXL_20231204_145001675.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282258/north_america/maritime_2023/PXL_20231204_145001675.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282258/north_america/maritime_2023/PXL_20231204_145001675.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231204_145001675"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 47.992075,
+        "longitude": -66.73956666666666
+      }
+    },
+    {
+      "id": "cluster-2",
+      "photos": [
+        {
+          "id": "PXL_20231204_165009469.jpg",
+          "url": "north_america/maritime_2023/PXL_20231204_165009469",
+          "position": {
+            "latitude": 47.97789166666667,
+            "longitude": -66.68699722222223
+          },
+          "date": "2023-12-04T12:50:09Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282261/north_america/maritime_2023/PXL_20231204_165009469.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282261/north_america/maritime_2023/PXL_20231204_165009469.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282261/north_america/maritime_2023/PXL_20231204_165009469.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231204_165009469"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 47.97789166666667,
+        "longitude": -66.68699722222223
+      }
+    },
+    {
+      "id": "cluster-3",
+      "photos": [
+        {
+          "id": "PXL_20231205_133610848.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_133610848",
+          "position": {
+            "latitude": 47.50899722222222,
+            "longitude": -65.67689444444444
+          },
+          "date": "2023-12-05T09:36:10Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282264/north_america/maritime_2023/PXL_20231205_133610848.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282264/north_america/maritime_2023/PXL_20231205_133610848.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282264/north_america/maritime_2023/PXL_20231205_133610848.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_133610848"
+          }
+        },
+        {
+          "id": "PXL_20231205_133616666.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_133616666",
+          "position": {
+            "latitude": 47.508944444444445,
+            "longitude": -65.67686388888889
+          },
+          "date": "2023-12-05T09:36:16Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282268/north_america/maritime_2023/PXL_20231205_133616666.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282268/north_america/maritime_2023/PXL_20231205_133616666.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282268/north_america/maritime_2023/PXL_20231205_133616666.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_133616666"
+          }
+        },
+        {
+          "id": "PXL_20231205_133618378.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_133618378",
+          "position": {
+            "latitude": 47.508944444444445,
+            "longitude": -65.67686388888889
+          },
+          "date": "2023-12-05T09:36:18Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282271/north_america/maritime_2023/PXL_20231205_133618378.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282271/north_america/maritime_2023/PXL_20231205_133618378.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282271/north_america/maritime_2023/PXL_20231205_133618378.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_133618378"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 47.50896203703704,
+        "longitude": -65.67687407407408
+      }
+    },
+    {
+      "id": "cluster-4",
+      "photos": [
+        {
+          "id": "PXL_20231205_165109265.MP.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_165109265.MP",
+          "position": {
+            "latitude": 47.78818888888889,
+            "longitude": -65.25495
+          },
+          "date": "2023-12-05T12:51:09Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282274/north_america/maritime_2023/PXL_20231205_165109265.MP.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282274/north_america/maritime_2023/PXL_20231205_165109265.MP.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282274/north_america/maritime_2023/PXL_20231205_165109265.MP.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_165109265.MP"
+          }
+        },
+        {
+          "id": "PXL_20231205_165111736.MP.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_165111736.MP",
+          "position": {
+            "latitude": 47.78818888888889,
+            "longitude": -65.25495
+          },
+          "date": "2023-12-05T12:51:11Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282278/north_america/maritime_2023/PXL_20231205_165111736.MP.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282278/north_america/maritime_2023/PXL_20231205_165111736.MP.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282278/north_america/maritime_2023/PXL_20231205_165111736.MP.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_165111736.MP"
+          }
+        },
+        {
+          "id": "PXL_20231205_165204951.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_165204951",
+          "position": {
+            "latitude": 47.78818888888889,
+            "longitude": -65.25495
+          },
+          "date": "2023-12-05T12:52:04Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282282/north_america/maritime_2023/PXL_20231205_165204951.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282282/north_america/maritime_2023/PXL_20231205_165204951.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282282/north_america/maritime_2023/PXL_20231205_165204951.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_165204951"
+          }
+        },
+        {
+          "id": "PXL_20231205_165442009.jpg",
+          "url": "north_america/maritime_2023/PXL_20231205_165442009",
+          "position": {
+            "latitude": 47.787588888888884,
+            "longitude": -65.25591666666666
+          },
+          "date": "2023-12-05T12:54:42Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282286/north_america/maritime_2023/PXL_20231205_165442009.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282286/north_america/maritime_2023/PXL_20231205_165442009.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282286/north_america/maritime_2023/PXL_20231205_165442009.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231205_165442009"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 47.788038888888885,
+        "longitude": -65.25519166666666
+      }
+    },
+    {
+      "id": "cluster-5",
+      "photos": [
+        {
+          "id": "PXL_20231206_134753572.jpg",
+          "url": "north_america/maritime_2023/PXL_20231206_134753572",
+          "position": {
+            "latitude": 46.541402777777776,
+            "longitude": -64.69972222222222
+          },
+          "date": "2023-12-06T09:47:53Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282289/north_america/maritime_2023/PXL_20231206_134753572.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282289/north_america/maritime_2023/PXL_20231206_134753572.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282289/north_america/maritime_2023/PXL_20231206_134753572.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231206_134753572"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.541402777777776,
+        "longitude": -64.69972222222222
+      }
+    },
+    {
+      "id": "cluster-6",
+      "photos": [
+        {
+          "id": "PXL_20231206_170113638.jpg",
+          "url": "north_america/maritime_2023/PXL_20231206_170113638",
+          "position": {
+            "latitude": 46.21866111111111,
+            "longitude": -64.55611944444445
+          },
+          "date": "2023-12-06T13:01:13Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282292/north_america/maritime_2023/PXL_20231206_170113638.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282292/north_america/maritime_2023/PXL_20231206_170113638.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282292/north_america/maritime_2023/PXL_20231206_170113638.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231206_170113638"
+          }
+        },
+        {
+          "id": "PXL_20231206_170717442.jpg",
+          "url": "north_america/maritime_2023/PXL_20231206_170717442",
+          "position": {
+            "latitude": 46.21866666666667,
+            "longitude": -64.55611111111111
+          },
+          "date": "2023-12-06T13:07:17Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282295/north_america/maritime_2023/PXL_20231206_170717442.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282295/north_america/maritime_2023/PXL_20231206_170717442.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282295/north_america/maritime_2023/PXL_20231206_170717442.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231206_170717442"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.21866388888889,
+        "longitude": -64.55611527777778
+      }
+    },
+    {
+      "id": "cluster-7",
+      "photos": [
+        {
+          "id": "PXL_20231206_202422369.jpg",
+          "url": "north_america/maritime_2023/PXL_20231206_202422369",
+          "position": {
+            "latitude": 46.39516111111111,
+            "longitude": -63.81175833333333
+          },
+          "date": "2023-12-06T16:24:22Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282298/north_america/maritime_2023/PXL_20231206_202422369.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282298/north_america/maritime_2023/PXL_20231206_202422369.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282298/north_america/maritime_2023/PXL_20231206_202422369.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231206_202422369"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.39516111111111,
+        "longitude": -63.81175833333333
+      }
+    },
+    {
+      "id": "cluster-8",
+      "photos": [
+        {
+          "id": "PXL_20231207_160607557.jpg",
+          "url": "north_america/maritime_2023/PXL_20231207_160607557",
+          "position": {
+            "latitude": 46.199236111111105,
+            "longitude": -63.13831666666667
+          },
+          "date": "2023-12-07T12:06:07Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282301/north_america/maritime_2023/PXL_20231207_160607557.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282301/north_america/maritime_2023/PXL_20231207_160607557.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282301/north_america/maritime_2023/PXL_20231207_160607557.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231207_160607557"
+          }
+        },
+        {
+          "id": "PXL_20231207_160729692.jpg",
+          "url": "north_america/maritime_2023/PXL_20231207_160729692",
+          "position": {
+            "latitude": 46.199211111111104,
+            "longitude": -63.1374
+          },
+          "date": "2023-12-07T12:07:29Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282305/north_america/maritime_2023/PXL_20231207_160729692.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282305/north_america/maritime_2023/PXL_20231207_160729692.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282305/north_america/maritime_2023/PXL_20231207_160729692.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231207_160729692"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.19922361111111,
+        "longitude": -63.137858333333334
+      }
+    },
+    {
+      "id": "cluster-9",
+      "photos": [
+        {
+          "id": "PXL_20231209_180627927.jpg",
+          "url": "north_america/maritime_2023/PXL_20231209_180627927",
+          "position": {
+            "latitude": 45.92711944444444,
+            "longitude": -63.84283611111111
+          },
+          "date": "2023-12-09T14:06:27Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282308/north_america/maritime_2023/PXL_20231209_180627927.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282308/north_america/maritime_2023/PXL_20231209_180627927.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282308/north_america/maritime_2023/PXL_20231209_180627927.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231209_180627927"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 45.92711944444444,
+        "longitude": -63.84283611111111
+      }
+    },
+    {
+      "id": "cluster-10",
+      "photos": [
+        {
+          "id": "PXL_20231210_173435588.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_173435588",
+          "position": {
+            "latitude": 45.75445833333333,
+            "longitude": -62.17489166666667
+          },
+          "date": "2023-12-10T13:34:35Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282318/north_america/maritime_2023/PXL_20231210_173435588.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282318/north_america/maritime_2023/PXL_20231210_173435588.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282318/north_america/maritime_2023/PXL_20231210_173435588.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_173435588"
+          }
+        },
+        {
+          "id": "PXL_20231210_173437512.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_173437512",
+          "position": {
+            "latitude": 45.75445833333333,
+            "longitude": -62.17489166666667
+          },
+          "date": "2023-12-10T13:34:37Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282322/north_america/maritime_2023/PXL_20231210_173437512.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282322/north_america/maritime_2023/PXL_20231210_173437512.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282322/north_america/maritime_2023/PXL_20231210_173437512.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_173437512"
+          }
+        },
+        {
+          "id": "PXL_20231210_173950875.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_173950875",
+          "position": {
+            "latitude": 45.7538,
+            "longitude": -62.176325
+          },
+          "date": "2023-12-10T13:39:50Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282325/north_america/maritime_2023/PXL_20231210_173950875.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282325/north_america/maritime_2023/PXL_20231210_173950875.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282325/north_america/maritime_2023/PXL_20231210_173950875.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_173950875"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 45.75423888888889,
+        "longitude": -62.17536944444444
+      }
+    },
+    {
+      "id": "cluster-11",
+      "photos": [
+        {
+          "id": "PXL_20231210_174646261.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_174646261",
+          "position": {
+            "latitude": 45.75109444444445,
+            "longitude": -62.18242222222222
+          },
+          "date": "2023-12-10T13:46:46Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282330/north_america/maritime_2023/PXL_20231210_174646261.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282330/north_america/maritime_2023/PXL_20231210_174646261.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282330/north_america/maritime_2023/PXL_20231210_174646261.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_174646261"
+          }
+        },
+        {
+          "id": "PXL_20231210_174712868.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_174712868",
+          "position": {
+            "latitude": 45.75109444444445,
+            "longitude": -62.18242222222222
+          },
+          "date": "2023-12-10T13:47:12Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282333/north_america/maritime_2023/PXL_20231210_174712868.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282333/north_america/maritime_2023/PXL_20231210_174712868.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282333/north_america/maritime_2023/PXL_20231210_174712868.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_174712868"
+          }
+        },
+        {
+          "id": "PXL_20231210_180944665.jpg",
+          "url": "north_america/maritime_2023/PXL_20231210_180944665",
+          "position": {
+            "latitude": 45.750458333333334,
+            "longitude": -62.18579166666667
+          },
+          "date": "2023-12-10T14:09:44Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282337/north_america/maritime_2023/PXL_20231210_180944665.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282337/north_america/maritime_2023/PXL_20231210_180944665.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282337/north_america/maritime_2023/PXL_20231210_180944665.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231210_180944665"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 45.75088240740741,
+        "longitude": -62.183545370370375
+      }
+    },
+    {
+      "id": "cluster-12",
+      "photos": [
+        {
+          "id": "PXL_20231212_183609478.MP.jpg",
+          "url": "north_america/maritime_2023/PXL_20231212_183609478.MP",
+          "position": {
+            "latitude": 45.64548055555556,
+            "longitude": -61.65747777777778
+          },
+          "date": "2023-12-12T14:36:09Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282342/north_america/maritime_2023/PXL_20231212_183609478.MP.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282342/north_america/maritime_2023/PXL_20231212_183609478.MP.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282342/north_america/maritime_2023/PXL_20231212_183609478.MP.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231212_183609478.MP"
+          }
+        },
+        {
+          "id": "PXL_20231212_190750213.jpg",
+          "url": "north_america/maritime_2023/PXL_20231212_190750213",
+          "position": {
+            "latitude": 45.64550555555555,
+            "longitude": -61.65750833333333
+          },
+          "date": "2023-12-12T15:07:50Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282345/north_america/maritime_2023/PXL_20231212_190750213.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282345/north_america/maritime_2023/PXL_20231212_190750213.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282345/north_america/maritime_2023/PXL_20231212_190750213.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231212_190750213"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 45.645493055555555,
+        "longitude": -61.657493055555555
+      }
+    },
+    {
+      "id": "cluster-13",
+      "photos": [
+        {
+          "id": "PXL_20231215_145039219.jpg",
+          "url": "north_america/maritime_2023/PXL_20231215_145039219",
+          "position": {
+            "latitude": 46.01372222222222,
+            "longitude": -60.39848888888889
+          },
+          "date": "2023-12-15T10:50:39Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282349/north_america/maritime_2023/PXL_20231215_145039219.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282349/north_america/maritime_2023/PXL_20231215_145039219.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282349/north_america/maritime_2023/PXL_20231215_145039219.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231215_145039219"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.01372222222222,
+        "longitude": -60.39848888888889
+      }
+    },
+    {
+      "id": "cluster-14",
+      "photos": [
+        {
+          "id": "PXL_20231217_153118606.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_153118606",
+          "position": {
+            "latitude": 46.662102777777775,
+            "longitude": -60.43883333333333
+          },
+          "date": "2023-12-17T11:31:18Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282353/north_america/maritime_2023/PXL_20231217_153118606.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282353/north_america/maritime_2023/PXL_20231217_153118606.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282353/north_america/maritime_2023/PXL_20231217_153118606.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_153118606"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.662102777777775,
+        "longitude": -60.43883333333333
+      }
+    },
+    {
+      "id": "cluster-15",
+      "photos": [
+        {
+          "id": "PXL_20231217_160459799.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_160459799",
+          "position": {
+            "latitude": 46.66405555555556,
+            "longitude": -60.4532
+          },
+          "date": "2023-12-17T12:04:59Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282356/north_america/maritime_2023/PXL_20231217_160459799.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282356/north_america/maritime_2023/PXL_20231217_160459799.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282356/north_america/maritime_2023/PXL_20231217_160459799.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_160459799"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.66405555555556,
+        "longitude": -60.4532
+      }
+    },
+    {
+      "id": "cluster-16",
+      "photos": [
+        {
+          "id": "PXL_20231217_182254458.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_182254458",
+          "position": {
+            "latitude": 46.77741388888889,
+            "longitude": -60.332033333333335
+          },
+          "date": "2023-12-17T14:22:54Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282360/north_america/maritime_2023/PXL_20231217_182254458.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282360/north_america/maritime_2023/PXL_20231217_182254458.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282360/north_america/maritime_2023/PXL_20231217_182254458.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_182254458"
+          }
+        },
+        {
+          "id": "PXL_20231217_182257162.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_182257162",
+          "position": {
+            "latitude": 46.77741388888889,
+            "longitude": -60.332033333333335
+          },
+          "date": "2023-12-17T14:22:57Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282364/north_america/maritime_2023/PXL_20231217_182257162.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282364/north_america/maritime_2023/PXL_20231217_182257162.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282364/north_america/maritime_2023/PXL_20231217_182257162.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_182257162"
+          }
+        },
+        {
+          "id": "PXL_20231217_182347019.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_182347019",
+          "position": {
+            "latitude": 46.77741388888889,
+            "longitude": -60.332033333333335
+          },
+          "date": "2023-12-17T14:23:47Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282368/north_america/maritime_2023/PXL_20231217_182347019.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282368/north_america/maritime_2023/PXL_20231217_182347019.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282368/north_america/maritime_2023/PXL_20231217_182347019.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_182347019"
+          }
+        },
+        {
+          "id": "PXL_20231217_182431100.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_182431100",
+          "position": {
+            "latitude": 46.777408333333334,
+            "longitude": -60.331986111111114
+          },
+          "date": "2023-12-17T14:24:31Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282372/north_america/maritime_2023/PXL_20231217_182431100.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282372/north_america/maritime_2023/PXL_20231217_182431100.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282372/north_america/maritime_2023/PXL_20231217_182431100.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_182431100"
+          }
+        },
+        {
+          "id": "PXL_20231217_183318980.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_183318980",
+          "position": {
+            "latitude": 46.77775833333333,
+            "longitude": -60.32758333333334
+          },
+          "date": "2023-12-17T14:33:18Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282375/north_america/maritime_2023/PXL_20231217_183318980.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282375/north_america/maritime_2023/PXL_20231217_183318980.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282375/north_america/maritime_2023/PXL_20231217_183318980.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_183318980"
+          }
+        },
+        {
+          "id": "PXL_20231217_183709482.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_183709482",
+          "position": {
+            "latitude": 46.778394444444444,
+            "longitude": -60.32801944444445
+          },
+          "date": "2023-12-17T14:37:09Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282378/north_america/maritime_2023/PXL_20231217_183709482.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282378/north_america/maritime_2023/PXL_20231217_183709482.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282378/north_america/maritime_2023/PXL_20231217_183709482.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_183709482"
+          }
+        },
+        {
+          "id": "PXL_20231217_184230988.jpg",
+          "url": "north_america/maritime_2023/PXL_20231217_184230988",
+          "position": {
+            "latitude": 46.77838611111111,
+            "longitude": -60.32581666666667
+          },
+          "date": "2023-12-17T14:42:30Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282381/north_america/maritime_2023/PXL_20231217_184230988.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282381/north_america/maritime_2023/PXL_20231217_184230988.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282381/north_america/maritime_2023/PXL_20231217_184230988.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231217_184230988"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 46.77774126984127,
+        "longitude": -60.329929365079366
+      }
+    },
+    {
+      "id": "cluster-17",
+      "photos": [
+        {
+          "id": "PXL_20231218_151151540.jpg",
+          "url": "north_america/maritime_2023/PXL_20231218_151151540",
+          "position": {
+            "latitude": 44.97096944444445,
+            "longitude": -62.08123055555556
+          },
+          "date": "2023-12-18T11:11:51Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282384/north_america/maritime_2023/PXL_20231218_151151540.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282384/north_america/maritime_2023/PXL_20231218_151151540.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282384/north_america/maritime_2023/PXL_20231218_151151540.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231218_151151540"
+          }
+        },
+        {
+          "id": "PXL_20231218_151203415.jpg",
+          "url": "north_america/maritime_2023/PXL_20231218_151203415",
+          "position": {
+            "latitude": 44.97096944444445,
+            "longitude": -62.08123055555556
+          },
+          "date": "2023-12-18T11:12:03Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282387/north_america/maritime_2023/PXL_20231218_151203415.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282387/north_america/maritime_2023/PXL_20231218_151203415.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282387/north_america/maritime_2023/PXL_20231218_151203415.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231218_151203415"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 44.97096944444445,
+        "longitude": -62.08123055555556
+      }
+    },
+    {
+      "id": "cluster-18",
+      "photos": [
+        {
+          "id": "PXL_20231218_180953920.jpg",
+          "url": "north_america/maritime_2023/PXL_20231218_180953920",
+          "position": {
+            "latitude": 44.71812777777778,
+            "longitude": -62.87878055555556
+          },
+          "date": "2023-12-18T14:09:53Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282390/north_america/maritime_2023/PXL_20231218_180953920.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282390/north_america/maritime_2023/PXL_20231218_180953920.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282390/north_america/maritime_2023/PXL_20231218_180953920.jpg",
+            "public_id": "north_america/maritime_2023/PXL_20231218_180953920"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 44.71812777777778,
+        "longitude": -62.87878055555556
+      }
+    }
+  ],
+  "independentPhotos": [],
+  "description": ""
+}

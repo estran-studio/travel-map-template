@@ -1,9 +1,10 @@
 {
   "id": "north_america",
   "name": "Amérique du Nord",
-  "startDate": "2024-11-26T22:43:49Z",
+  "startDate": "2023-12-04T10:50:01Z",
   "endDate": "2026-08-27T14:14:14Z",
   "itineraries": [
+    "maritime_2023",
     "rust_belt",
     "alabama",
     "new_orlean_missisipi",
@@ -11,6 +12,7 @@
     "nort_west",
     "bc_2025",
     "yukon_2025",
+    "rocheuses_2025",
     "usa_2026",
     "quebec_2026"
   ],

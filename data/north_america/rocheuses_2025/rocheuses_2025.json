@@ -1,0 +1,444 @@
+{
+  "id": "rocheuses_2025",
+  "name": "Rocheuses 2025",
+  "route": {
+    "start": {
+      "latitude": 53.80005833333333,
+      "longitude": -121.31211388888889
+    },
+    "end": {
+      "latitude": 50.144391666666664,
+      "longitude": -115.80524166666666
+    },
+    "path": [
+      {
+        "latitude": 53.80005833333333,
+        "longitude": -121.31211388888889,
+        "date": "2025-11-02T12:58:19Z"
+      },
+      {
+        "latitude": 53.07625277777778,
+        "longitude": -119.18487222222222,
+        "date": "2025-11-03T13:34:43Z"
+      },
+      {
+        "latitude": 51.41015,
+        "longitude": -112.371175,
+        "date": "2025-11-03T16:49:06Z"
+      },
+      {
+        "latitude": 49.20599444444445,
+        "longitude": -93.078825,
+        "date": "2025-11-04T12:14:31Z"
+      },
+      {
+        "latitude": 52.88129444444444,
+        "longitude": -118.07811111111111,
+        "date": "2025-11-04T14:27:56Z"
+      },
+      {
+        "latitude": 53.17640029972222,
+        "longitude": -117.9718926,
+        "date": "2025-11-04T14:58:49Z"
+      },
+      {
+        "latitude": 53.34545555555556,
+        "longitude": -117.79339166666666,
+        "date": "2025-11-06T17:27:55Z"
+      },
+      {
+        "latitude": 53.35295277777778,
+        "longitude": -117.77770277777778,
+        "date": "2025-11-07T13:07:52Z"
+      },
+      {
+        "latitude": 51.99937777777778,
+        "longitude": -116.50199722222223,
+        "date": "2025-11-09T17:46:45Z"
+      },
+      {
+        "latitude": 51.699394444444444,
+        "longitude": -116.47357222222223,
+        "date": "2025-11-11T14:57:45Z"
+      },
+      {
+        "latitude": 51.416513888888886,
+        "longitude": -116.21744166666667,
+        "date": "2025-11-12T10:48:25Z"
+      },
+      {
+        "latitude": 51.186524999999996,
+        "longitude": -114.82381111111111,
+        "date": "2025-11-13T13:55:11Z"
+      },
+      {
+        "latitude": 50.144391666666664,
+        "longitude": -115.80524166666666,
+        "date": "2025-11-28T18:46:36Z"
+      }
+    ]
+  },
+  "startDate": "2025-11-02T12:58:19Z",
+  "endDate": "2025-11-28T18:46:36Z",
+  "photoClusters": [
+    {
+      "id": "cluster-1",
+      "photos": [
+        {
+          "id": "20251102_125819.jpg",
+          "url": "north_america/rocheuses_2025/20251102_125819",
+          "position": {
+            "latitude": 53.80005833333333,
+            "longitude": -121.31211388888889
+          },
+          "date": "2025-11-02T12:58:19Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282393/north_america/rocheuses_2025/20251102_125819.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282393/north_america/rocheuses_2025/20251102_125819.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282393/north_america/rocheuses_2025/20251102_125819.jpg",
+            "public_id": "north_america/rocheuses_2025/20251102_125819"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 53.80005833333333,
+        "longitude": -121.31211388888889
+      }
+    },
+    {
+      "id": "cluster-2",
+      "photos": [
+        {
+          "id": "20251103_133443.jpg",
+          "url": "north_america/rocheuses_2025/20251103_133443",
+          "position": {
+            "latitude": 53.07625277777778,
+            "longitude": -119.18487222222222
+          },
+          "date": "2025-11-03T13:34:43Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282399/north_america/rocheuses_2025/20251103_133443.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282399/north_america/rocheuses_2025/20251103_133443.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282399/north_america/rocheuses_2025/20251103_133443.jpg",
+            "public_id": "north_america/rocheuses_2025/20251103_133443"
+          }
+        },
+        {
+          "id": "20251103_133656.jpg",
+          "url": "north_america/rocheuses_2025/20251103_133656",
+          "position": {
+            "latitude": 53.07699166666667,
+            "longitude": -119.18350000000001
+          },
+          "date": "2025-11-03T13:36:56Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282402/north_america/rocheuses_2025/20251103_133656.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282402/north_america/rocheuses_2025/20251103_133656.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282402/north_america/rocheuses_2025/20251103_133656.jpg",
+            "public_id": "north_america/rocheuses_2025/20251103_133656"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 53.07662222222223,
+        "longitude": -119.18418611111112
+      }
+    },
+    {
+      "id": "cluster-3",
+      "photos": [
+        {
+          "id": "20251103_164906.jpg",
+          "url": "north_america/rocheuses_2025/20251103_164906",
+          "position": {
+            "latitude": 51.41015,
+            "longitude": -112.371175
+          },
+          "date": "2025-11-03T16:49:06Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282406/north_america/rocheuses_2025/20251103_164906.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282406/north_america/rocheuses_2025/20251103_164906.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282406/north_america/rocheuses_2025/20251103_164906.jpg",
+            "public_id": "north_america/rocheuses_2025/20251103_164906"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 51.41015,
+        "longitude": -112.371175
+      }
+    },
+    {
+      "id": "cluster-4",
+      "photos": [
+        {
+          "id": "20251104_121431.jpg",
+          "url": "north_america/rocheuses_2025/20251104_121431",
+          "position": {
+            "latitude": 49.20599444444445,
+            "longitude": -93.078825
+          },
+          "date": "2025-11-04T12:14:31Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282409/north_america/rocheuses_2025/20251104_121431.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282409/north_america/rocheuses_2025/20251104_121431.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282409/north_america/rocheuses_2025/20251104_121431.jpg",
+            "public_id": "north_america/rocheuses_2025/20251104_121431"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 49.20599444444445,
+        "longitude": -93.078825
+      }
+    },
+    {
+      "id": "cluster-5",
+      "photos": [
+        {
+          "id": "20251104_142755.jpg",
+          "url": "north_america/rocheuses_2025/20251104_142755",
+          "position": {
+            "latitude": 52.88129444444444,
+            "longitude": -118.07811111111111
+          },
+          "date": "2025-11-04T14:27:56Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282413/north_america/rocheuses_2025/20251104_142755.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282413/north_america/rocheuses_2025/20251104_142755.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282413/north_america/rocheuses_2025/20251104_142755.jpg",
+            "public_id": "north_america/rocheuses_2025/20251104_142755"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 52.88129444444444,
+        "longitude": -118.07811111111111
+      }
+    },
+    {
+      "id": "cluster-6",
+      "photos": [
+        {
+          "id": "20251104_145849.jpg",
+          "url": "north_america/rocheuses_2025/20251104_145849",
+          "position": {
+            "latitude": 53.17640029972222,
+            "longitude": -117.9718926
+          },
+          "date": "2025-11-04T14:58:49Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282416/north_america/rocheuses_2025/20251104_145849.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282416/north_america/rocheuses_2025/20251104_145849.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282416/north_america/rocheuses_2025/20251104_145849.jpg",
+            "public_id": "north_america/rocheuses_2025/20251104_145849"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 53.17640029972222,
+        "longitude": -117.9718926
+      }
+    },
+    {
+      "id": "cluster-7",
+      "photos": [
+        {
+          "id": "20251106_172755.jpg",
+          "url": "north_america/rocheuses_2025/20251106_172755",
+          "position": {
+            "latitude": 53.34545555555556,
+            "longitude": -117.79339166666666
+          },
+          "date": "2025-11-06T17:27:55Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282419/north_america/rocheuses_2025/20251106_172755.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282419/north_america/rocheuses_2025/20251106_172755.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282419/north_america/rocheuses_2025/20251106_172755.jpg",
+            "public_id": "north_america/rocheuses_2025/20251106_172755"
+          }
+        },
+        {
+          "id": "20251106_175744.jpg",
+          "url": "north_america/rocheuses_2025/20251106_175744",
+          "position": {
+            "latitude": 53.34578055555556,
+            "longitude": -117.79349444444445
+          },
+          "date": "2025-11-06T17:57:44Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282422/north_america/rocheuses_2025/20251106_175744.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282422/north_america/rocheuses_2025/20251106_175744.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282422/north_america/rocheuses_2025/20251106_175744.jpg",
+            "public_id": "north_america/rocheuses_2025/20251106_175744"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 53.34561805555556,
+        "longitude": -117.79344305555556
+      }
+    },
+    {
+      "id": "cluster-8",
+      "photos": [
+        {
+          "id": "20251107_130752.jpg",
+          "url": "north_america/rocheuses_2025/20251107_130752",
+          "position": {
+            "latitude": 53.35295277777778,
+            "longitude": -117.77770277777778
+          },
+          "date": "2025-11-07T13:07:52Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282426/north_america/rocheuses_2025/20251107_130752.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282426/north_america/rocheuses_2025/20251107_130752.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282426/north_america/rocheuses_2025/20251107_130752.jpg",
+            "public_id": "north_america/rocheuses_2025/20251107_130752"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 53.35295277777778,
+        "longitude": -117.77770277777778
+      }
+    },
+    {
+      "id": "cluster-9",
+      "photos": [
+        {
+          "id": "20251109_174644.jpg",
+          "url": "north_america/rocheuses_2025/20251109_174644",
+          "position": {
+            "latitude": 51.99937777777778,
+            "longitude": -116.50199722222223
+          },
+          "date": "2025-11-09T17:46:45Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282428/north_america/rocheuses_2025/20251109_174644.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282428/north_america/rocheuses_2025/20251109_174644.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282428/north_america/rocheuses_2025/20251109_174644.jpg",
+            "public_id": "north_america/rocheuses_2025/20251109_174644"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 51.99937777777778,
+        "longitude": -116.50199722222223
+      }
+    },
+    {
+      "id": "cluster-10",
+      "photos": [
+        {
+          "id": "20251111_145745.jpg",
+          "url": "north_america/rocheuses_2025/20251111_145745",
+          "position": {
+            "latitude": 51.699394444444444,
+            "longitude": -116.47357222222223
+          },
+          "date": "2025-11-11T14:57:45Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282434/north_america/rocheuses_2025/20251111_145745.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282434/north_america/rocheuses_2025/20251111_145745.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282434/north_america/rocheuses_2025/20251111_145745.jpg",
+            "public_id": "north_america/rocheuses_2025/20251111_145745"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 51.699394444444444,
+        "longitude": -116.47357222222223
+      }
+    },
+    {
+      "id": "cluster-11",
+      "photos": [
+        {
+          "id": "20251112_104825.jpg",
+          "url": "north_america/rocheuses_2025/20251112_104825",
+          "position": {
+            "latitude": 51.416513888888886,
+            "longitude": -116.21744166666667
+          },
+          "date": "2025-11-12T10:48:25Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282436/north_america/rocheuses_2025/20251112_104825.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282436/north_america/rocheuses_2025/20251112_104825.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282436/north_america/rocheuses_2025/20251112_104825.jpg",
+            "public_id": "north_america/rocheuses_2025/20251112_104825"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 51.416513888888886,
+        "longitude": -116.21744166666667
+      }
+    },
+    {
+      "id": "cluster-12",
+      "photos": [
+        {
+          "id": "20251113_135511.jpg",
+          "url": "north_america/rocheuses_2025/20251113_135511",
+          "position": {
+            "latitude": 51.186524999999996,
+            "longitude": -114.82381111111111
+          },
+          "date": "2025-11-13T13:55:11Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282439/north_america/rocheuses_2025/20251113_135511.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282439/north_america/rocheuses_2025/20251113_135511.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282439/north_america/rocheuses_2025/20251113_135511.jpg",
+            "public_id": "north_america/rocheuses_2025/20251113_135511"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 51.186524999999996,
+        "longitude": -114.82381111111111
+      }
+    },
+    {
+      "id": "cluster-13",
+      "photos": [
+        {
+          "id": "20251128_184636.jpg",
+          "url": "north_america/rocheuses_2025/20251128_184636",
+          "position": {
+            "latitude": 50.144391666666664,
+            "longitude": -115.80524166666666
+          },
+          "date": "2025-11-28T18:46:36Z",
+          "description": "",
+          "cloudinary": {
+            "secure_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/v1797282443/north_america/rocheuses_2025/20251128_184636.jpg",
+            "optimized_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_600,q_auto:good,w_800/v1797282443/north_america/rocheuses_2025/20251128_184636.jpg",
+            "thumbnail_url": "https://res.cloudinary.com/dgg5cyhsu/image/upload/c_limit,h_300,q_auto:eco,w_400/v1797282443/north_america/rocheuses_2025/20251128_184636.jpg",
+            "public_id": "north_america/rocheuses_2025/20251128_184636"
+          }
+        }
+      ],
+      "position": {
+        "latitude": 50.144391666666664,
+        "longitude": -115.80524166666666
+      }
+    }
+  ],
+  "independentPhotos": [],
+  "description": ""
+}
