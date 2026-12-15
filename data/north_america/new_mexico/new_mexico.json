@@ -2249,8 +2249,7 @@
       { "latitude": 36.3212, "longitude": -106.5023 },
       { "latitude": 36.3239, "longitude": -106.5055 },
       { "latitude": 36.3379, "longitude": -106.5134 },
-      { "latitude": 36.3336, "longitude": -106.5219 }
-    ]
+      { "latitude": 36.3336, "longitude": -106.5219 }]
   },
   "startDate": "2025-02-07T11:10:00Z",
   "endDate": "2025-03-22T11:17:53Z",
@@ -2272,7 +2271,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.8897525, "longitude": -105.703079 }
+      "position": {
+        "latitude": 32.8897525,
+        "longitude": -105.703079
+      }
     },
     {
       "id": "cluster-2",
@@ -2304,7 +2306,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.876556549861114, "longitude": -105.71072354972222 }
+      "position": {
+        "latitude": 32.876556549861114,
+        "longitude": -105.71072354972222
+      }
     },
     {
       "id": "cluster-3",
@@ -2323,7 +2328,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.88933409972222, "longitude": -105.70408829972223 }
+      "position": {
+        "latitude": 32.88933409972222,
+        "longitude": -105.70408829972223
+      }
     },
     {
       "id": "cluster-5",
@@ -2342,7 +2350,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.875145799722226, "longitude": -105.79391169972222 }
+      "position": {
+        "latitude": 32.875145799722226,
+        "longitude": -105.79391169972222
+      }
     },
     {
       "id": "cluster-6",
@@ -2361,7 +2372,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.87280259972222, "longitude": -105.81006259972222 }
+      "position": {
+        "latitude": 32.87280259972222,
+        "longitude": -105.81006259972222
+      }
     },
     {
       "id": "cluster-7",
@@ -2380,7 +2394,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.8751648, "longitude": -105.7897664 }
+      "position": {
+        "latitude": 32.8751648,
+        "longitude": -105.7897664
+      }
     },
     {
       "id": "cluster-8",
@@ -2399,7 +2416,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.94854409972222, "longitude": -105.87578289999999 }
+      "position": {
+        "latitude": 32.94854409972222,
+        "longitude": -105.87578289999999
+      }
     },
     {
       "id": "cluster-10",
@@ -2418,7 +2438,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.94747679972222, "longitude": -105.87550999999999 }
+      "position": {
+        "latitude": 32.94747679972222,
+        "longitude": -105.87550999999999
+      }
     },
     {
       "id": "cluster-11",
@@ -2437,7 +2460,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.9524248, "longitude": -105.88238579972221 }
+      "position": {
+        "latitude": 32.9524248,
+        "longitude": -105.88238579972221
+      }
     },
     {
       "id": "cluster-12",
@@ -2456,7 +2482,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.947604399999996, "longitude": -105.87544699972221 }
+      "position": {
+        "latitude": 32.947604399999996,
+        "longitude": -105.87544699972221
+      }
     },
     {
       "id": "cluster-13",
@@ -2475,7 +2504,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.02928599972222, "longitude": -105.9643274 }
+      "position": {
+        "latitude": 33.02928599972222,
+        "longitude": -105.9643274
+      }
     },
     {
       "id": "cluster-14",
@@ -2507,7 +2539,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.86923679986111, "longitude": -105.97888204986111 }
+      "position": {
+        "latitude": 32.86923679986111,
+        "longitude": -105.97888204986111
+      }
     },
     {
       "id": "cluster-15",
@@ -2526,7 +2561,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.919848099999996, "longitude": -105.96078049972222 }
+      "position": {
+        "latitude": 32.919848099999996,
+        "longitude": -105.96078049972222
+      }
     },
     {
       "id": "cluster-16",
@@ -2545,7 +2583,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.8192874, "longitude": -106.27243479972222 }
+      "position": {
+        "latitude": 32.8192874,
+        "longitude": -106.27243479972222
+      }
     },
     {
       "id": "cluster-17",
@@ -2564,7 +2605,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.821485099861114, "longitude": -106.28267529972221 }
+      "position": {
+        "latitude": 32.821485099861114,
+        "longitude": -106.28267529972221
+      }
     },
     {
       "id": "cluster-19",
@@ -2583,7 +2627,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.4200133, "longitude": -106.77220679999999 }
+      "position": {
+        "latitude": 32.4200133,
+        "longitude": -106.77220679999999
+      }
     },
     {
       "id": "cluster-20",
@@ -2602,7 +2649,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.437281199999994, "longitude": -106.7752784 }
+      "position": {
+        "latitude": 32.437281199999994,
+        "longitude": -106.7752784
+      }
     },
     {
       "id": "cluster-21",
@@ -2634,7 +2684,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.446023049722214, "longitude": -106.77496174972222 }
+      "position": {
+        "latitude": 32.446023049722214,
+        "longitude": -106.77496174972222
+      }
     },
     {
       "id": "cluster-22",
@@ -2666,7 +2719,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.4503471, "longitude": -106.77954624972222 }
+      "position": {
+        "latitude": 32.4503471,
+        "longitude": -106.77954624972222
+      }
     },
     {
       "id": "cluster-23",
@@ -2685,7 +2741,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.4268304, "longitude": -106.7732335 }
+      "position": {
+        "latitude": 32.4268304,
+        "longitude": -106.7732335
+      }
     },
     {
       "id": "cluster-24",
@@ -2704,7 +2763,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.40940719972222, "longitude": -106.7713303 }
+      "position": {
+        "latitude": 32.40940719972222,
+        "longitude": -106.7713303
+      }
     },
     {
       "id": "cluster-25",
@@ -2723,7 +2785,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.287512899999996, "longitude": -106.6919285 }
+      "position": {
+        "latitude": 32.287512899999996,
+        "longitude": -106.6919285
+      }
     },
     {
       "id": "cluster-26",
@@ -2755,7 +2820,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.28972385, "longitude": -106.69735564986112 }
+      "position": {
+        "latitude": 32.28972385,
+        "longitude": -106.69735564986112
+      }
     },
     {
       "id": "cluster-27",
@@ -2826,7 +2894,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.330724019777776, "longitude": -106.62504285983331 }
+      "position": {
+        "latitude": 32.330724019777776,
+        "longitude": -106.62504285983331
+      }
     },
     {
       "id": "cluster-28",
@@ -2845,7 +2916,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.5380672, "longitude": -108.01521069972222 }
+      "position": {
+        "latitude": 32.5380672,
+        "longitude": -108.01521069972222
+      }
     },
     {
       "id": "cluster-29",
@@ -2864,7 +2938,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.5748389, "longitude": -107.9487321 }
+      "position": {
+        "latitude": 32.5748389,
+        "longitude": -107.9487321
+      }
     },
     {
       "id": "cluster-30",
@@ -2922,7 +2999,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.576150624930555, "longitude": -107.95623117479167 }
+      "position": {
+        "latitude": 32.576150624930555,
+        "longitude": -107.95623117479167
+      }
     },
     {
       "id": "cluster-31",
@@ -2954,7 +3034,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.5750107, "longitude": -107.9491373 }
+      "position": {
+        "latitude": 32.5750107,
+        "longitude": -107.9491373
+      }
     },
     {
       "id": "cluster-32",
@@ -3064,7 +3147,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.9258967554321, "longitude": -108.18370206651235 }
+      "position": {
+        "latitude": 32.9258967554321,
+        "longitude": -108.18370206651235
+      }
     },
     {
       "id": "cluster-33",
@@ -3148,7 +3234,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.945914566481484, "longitude": -108.21083566657408 }
+      "position": {
+        "latitude": 32.945914566481484,
+        "longitude": -108.21083566657408
+      }
     },
     {
       "id": "cluster-34",
@@ -3167,7 +3256,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.947946699999996, "longitude": -108.2200445 }
+      "position": {
+        "latitude": 32.947946699999996,
+        "longitude": -108.2200445
+      }
     },
     {
       "id": "cluster-35",
@@ -3199,7 +3291,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.94103434986111, "longitude": -108.19390870000001 }
+      "position": {
+        "latitude": 32.94103434986111,
+        "longitude": -108.19390870000001
+      }
     },
     {
       "id": "cluster-36",
@@ -3218,7 +3313,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.93755459972222, "longitude": -108.17709609972222 }
+      "position": {
+        "latitude": 32.93755459972222,
+        "longitude": -108.17709609972222
+      }
     },
     {
       "id": "cluster-37",
@@ -3250,7 +3348,10 @@
           }
         }
       ],
-      "position": { "latitude": 32.94600964986111, "longitude": -108.19055035 }
+      "position": {
+        "latitude": 32.94600964986111,
+        "longitude": -108.19055035
+      }
     },
     {
       "id": "cluster-38",
@@ -3269,7 +3370,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.00812439972222, "longitude": -108.2230308 }
+      "position": {
+        "latitude": 33.00812439972222,
+        "longitude": -108.2230308
+      }
     },
     {
       "id": "cluster-39",
@@ -3288,7 +3392,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.1192794, "longitude": -108.19667359972223 }
+      "position": {
+        "latitude": 33.1192794,
+        "longitude": -108.19667359972223
+      }
     },
     {
       "id": "cluster-40",
@@ -3307,7 +3414,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.179431699999995, "longitude": -108.2075844 }
+      "position": {
+        "latitude": 33.179431699999995,
+        "longitude": -108.2075844
+      }
     },
     {
       "id": "cluster-42",
@@ -3339,7 +3449,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.27032524972222, "longitude": -108.2595387998611 }
+      "position": {
+        "latitude": 33.27032524972222,
+        "longitude": -108.2595387998611
+      }
     },
     {
       "id": "cluster-43",
@@ -3358,7 +3471,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.28610079972222, "longitude": -108.26795319972221 }
+      "position": {
+        "latitude": 33.28610079972222,
+        "longitude": -108.26795319972221
+      }
     },
     {
       "id": "cluster-44",
@@ -3390,7 +3506,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.29236516657407, "longitude": -108.2700170999074 }
+      "position": {
+        "latitude": 33.29236516657407,
+        "longitude": -108.2700170999074
+      }
     },
     {
       "id": "cluster-45",
@@ -3409,7 +3528,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.28734519972222, "longitude": -108.26995469972222 }
+      "position": {
+        "latitude": 33.28734519972222,
+        "longitude": -108.26995469972222
+      }
     },
     {
       "id": "cluster-46",
@@ -3441,7 +3563,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.2756086, "longitude": -108.26360515 }
+      "position": {
+        "latitude": 33.2756086,
+        "longitude": -108.26360515
+      }
     },
     {
       "id": "cluster-47",
@@ -3460,7 +3585,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.27181339972222, "longitude": -108.2595886 }
+      "position": {
+        "latitude": 33.27181339972222,
+        "longitude": -108.2595886
+      }
     },
     {
       "id": "cluster-48",
@@ -3479,7 +3607,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.2447883, "longitude": -108.2522756 }
+      "position": {
+        "latitude": 33.2447883,
+        "longitude": -108.2522756
+      }
     },
     {
       "id": "cluster-49",
@@ -3602,7 +3733,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.22708328864198, "longitude": -108.26850093320988 }
+      "position": {
+        "latitude": 33.22708328864198,
+        "longitude": -108.26850093320988
+      }
     },
     {
       "id": "cluster-50",
@@ -3621,7 +3755,10 @@
           }
         }
       ],
-      "position": { "latitude": 33.18352509972222, "longitude": -108.82984759972221 }
+      "position": {
+        "latitude": 33.18352509972222,
+        "longitude": -108.82984759972221
+      }
     },
     {
       "id": "cluster-51",
@@ -3640,7 +3777,10 @@
           }
         }
       ],
-      "position": { "latitude": 34.8725236, "longitude": -107.89035409972223 }
+      "position": {
+        "latitude": 34.8725236,
+        "longitude": -107.89035409972223
+      }
     },
     {
       "id": "cluster-52",
@@ -3659,7 +3799,10 @@
           }
         }
       ],
-      "position": { "latitude": 34.7383852, "longitude": -107.92896469972223 }
+      "position": {
+        "latitude": 34.7383852,
+        "longitude": -107.92896469972223
+      }
     },
     {
       "id": "cluster-53",
@@ -3678,7 +3821,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.18116669972222, "longitude": -106.7097564 }
+      "position": {
+        "latitude": 35.18116669972222,
+        "longitude": -106.7097564
+      }
     },
     {
       "id": "cluster-54",
@@ -3710,7 +3856,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.1781914498611, "longitude": -106.70449729986112 }
+      "position": {
+        "latitude": 35.1781914498611,
+        "longitude": -106.70449729986112
+      }
     },
     {
       "id": "cluster-55",
@@ -3729,7 +3878,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.3436603, "longitude": -106.4529301 }
+      "position": {
+        "latitude": 35.3436603,
+        "longitude": -106.4529301
+      }
     },
     {
       "id": "cluster-56",
@@ -3800,7 +3952,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.50396607983333, "longitude": -106.85063993988888 }
+      "position": {
+        "latitude": 35.50396607983333,
+        "longitude": -106.85063993988888
+      }
     },
     {
       "id": "cluster-57",
@@ -3819,7 +3974,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.55502979972222, "longitude": -106.80787689972222 }
+      "position": {
+        "latitude": 35.55502979972222,
+        "longitude": -106.80787689972222
+      }
     },
     {
       "id": "cluster-58",
@@ -3838,7 +3996,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.5100362, "longitude": -106.8003554 }
+      "position": {
+        "latitude": 35.5100362,
+        "longitude": -106.8003554
+      }
     },
     {
       "id": "cluster-59",
@@ -3857,7 +4018,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.087651299722225, "longitude": -106.661674 }
+      "position": {
+        "latitude": 35.087651299722225,
+        "longitude": -106.661674
+      }
     },
     {
       "id": "cluster-60",
@@ -3928,7 +4092,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.91291211983334, "longitude": -106.28278011988887 }
+      "position": {
+        "latitude": 35.91291211983334,
+        "longitude": -106.28278011988887
+      }
     },
     {
       "id": "cluster-61",
@@ -3973,7 +4140,10 @@
           }
         }
       ],
-      "position": { "latitude": 35.60603396657408, "longitude": -106.13720776657408 }
+      "position": {
+        "latitude": 35.60603396657408,
+        "longitude": -106.13720776657408
+      }
     },
     {
       "id": "cluster-62",
@@ -3992,7 +4162,10 @@
           }
         }
       ],
-      "position": { "latitude": 36.333114, "longitude": -106.521477 }
+      "position": {
+        "latitude": 36.333114,
+        "longitude": -106.521477
+      }
     },
     {
       "id": "cluster-63",
@@ -4037,7 +4210,10 @@
           }
         }
       ],
-      "position": { "latitude": 36.33667379990741, "longitude": -106.53138236648147 }
+      "position": {
+        "latitude": 36.33667379990741,
+        "longitude": -106.53138236648147
+      }
     },
     {
       "id": "cluster-64",
@@ -4056,7 +4232,10 @@
           }
         }
       ],
-      "position": { "latitude": 36.330979399722224, "longitude": -106.51582849972222 }
+      "position": {
+        "latitude": 36.330979399722224,
+        "longitude": -106.51582849972222
+      }
     },
     {
       "id": "cluster-65",
@@ -4101,7 +4280,10 @@
           }
         }
       ],
-      "position": { "latitude": 36.33309903314815, "longitude": -106.5220060998148 }
+      "position": {
+        "latitude": 36.33309903314815,
+        "longitude": -106.5220060998148
+      }
     }
   ],
   "independentPhotos": [],
