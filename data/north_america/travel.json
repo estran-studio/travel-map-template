@@ -2,7 +2,7 @@
   "id": "north_america",
   "name": "Amérique du Nord",
   "startDate": "2023-12-04T10:50:01Z",
-  "endDate": "2026-08-27T14:14:14Z",
+  "endDate": "2026-11-06T16:30:15Z",
   "itineraries": [
     "maritime_2023",
     "labrador_terreneuve_2024",
@@ -16,7 +16,8 @@
     "yukon_2025",
     "rocheuses_2025",
     "usa_2026",
-    "quebec_2026"
+    "quebec_2026",
+    "terreneuve_2026"
   ],
   "description": ""
 }
